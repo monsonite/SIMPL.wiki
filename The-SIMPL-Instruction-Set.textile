@@ -5,7 +5,7 @@ In general lower case characters a-z are used for calling functions or commands,
 a          Assemble               Invoke assembler mode
 b          Block                  load block number x from external RAM 
 c          Compile                compile block x
-d          Dump                   Generate a classic old-style hexadecimal dump with 32 memory locations per line and  ASCII contents in extra column on right hand side           
+d          Dump                   Generate a classic hexadecimal dump with 32 memory locations per line and  ASCII contents in extra column on right hand side           
 e          Edit                   edit block number x
 f          File                   load a file to external RAM
 g          Go                     Execute code from a given memory address
@@ -77,3 +77,4 @@ $                   convert number to HEX
 
 :                   Begin a colon definition
 ;                   Close a colon definition    (Compile it)
+
