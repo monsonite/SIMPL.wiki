@@ -1,4 +1,5 @@
 The SIMPL Archives
+
 An Archive of Blog Posts on SIMPL.
 
 Postings about SIMPL have appeared regularly on my blog for almost the last 3 years.
@@ -62,9 +63,9 @@ Here are some of the primitives
 /             DIV
 
 &           AND
-|              OR
-^             XOR
-~            INV
+|           OR
+^           XOR
+~           INV
 
 @           FETCH
 !             STORE
